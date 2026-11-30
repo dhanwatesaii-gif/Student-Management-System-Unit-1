@@ -1,0 +1,13 @@
+test_add_search_and_duplicate (test_system.PrototypeTests.test_add_search_and_duplicate) ... ok
+test_complete_session (test_system.PrototypeTests.test_complete_session) ... ok
+test_empty_display_and_menu_exit (test_system.PrototypeTests.test_empty_display_and_menu_exit) ... ok
+test_reject_invalid_without_mutation (test_system.PrototypeTests.test_reject_invalid_without_mutation) ... ok
+test_attendance_boundaries (test_validation.ValidationTests.test_attendance_boundaries) ... ok
+test_average (test_validation.ValidationTests.test_average) ... ok
+test_grade_boundaries (test_validation.ValidationTests.test_grade_boundaries) ... ok
+test_invalid_marks (test_validation.ValidationTests.test_invalid_marks) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
